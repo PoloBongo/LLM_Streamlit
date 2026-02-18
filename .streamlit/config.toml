@@ -1,0 +1,9 @@
+[theme]
+primaryColor="white"
+backgroundColor="black"
+secondaryBackgroundColor="black"
+textColor="white"
+font="sans serif"
+base="dark"
+[server]
+maxUploadSize = 200
